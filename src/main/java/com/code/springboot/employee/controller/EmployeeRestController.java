@@ -59,7 +59,7 @@ public class EmployeeRestController {
     @Operation(summary = "Delete Employee", description = "Delete employee from database")
     @ResponseStatus(HttpStatus.NO_CONTENT)
     @DeleteMapping("/{employeeId}")
-    void deleteEmployee(@PathVariable @Min(value = 1) long id) {
-        employeeService.deleteById(id);
+    void deleteEmployee(@PathVariable @Min(value = 1) long employeeId) {
+        employeeService.deleteById(employeeId);
     }
 }
